@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /u-app-host/app
+Disallow: /u-app-host/auth/
+Disallow: /u-app-host/login
+Sitemap: https://vetrox2.github.io/u-app-host/sitemap.xml

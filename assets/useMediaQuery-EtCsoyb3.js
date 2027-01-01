@@ -1,0 +1,1 @@
+import{L as e,z as t}from"./jsx-runtime-61MjKQHI.js";var n=t(e(),1),r=`(max-width: 767px)`;function i(e){let t=n.useCallback(t=>{let n=window.matchMedia(e);return n.addEventListener(`change`,t),()=>n.removeEventListener(`change`,t)},[e]);return n.useSyncExternalStore(t,()=>window.matchMedia(e).matches,()=>!1)}function a(){return i(r)}export{i as n,a as t};

@@ -1,0 +1,1 @@
+import{F as e,S as t,c as n}from"./i18n-kf1x7x1N.js";function r(){let{i18n:r}=e(),i=r.language?.slice(0,2);return e=>n(e,t(i)?i:`pl`)}export{r as t};

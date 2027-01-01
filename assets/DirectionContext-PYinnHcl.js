@@ -1,0 +1,1 @@
+import{L as e,z as t}from"./jsx-runtime-61MjKQHI.js";var n=t(e(),1);function r({controlled:e,default:t,name:r,state:i=`value`}){let{current:a}=n.useRef(e!==void 0),[o,s]=n.useState(t);return[a&&e!==void 0?e:o,n.useCallback(e=>{a||s(e)},[])]}var i=n.createContext(void 0);function a(){return n.useContext(i)?.direction??`ltr`}export{r as n,a as t};

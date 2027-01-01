@@ -1,0 +1,1 @@
+import{O as e}from"./auth-BTDpNhC-.js";var t=e(e=>({files:[],receive:t=>e({files:t}),clear:()=>e({files:[]})}));export{t};
